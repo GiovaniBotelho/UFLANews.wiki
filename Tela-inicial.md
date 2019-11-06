@@ -9,7 +9,7 @@ Caso deseje se cadastrar no UFLANews, clique no botão **Cadastrar**.
 Caso tenha esquecido sua senha, basta clicar em **Esqueci a senha** e então será redirecionado para a tela de reenvio de senha.
 
 # Cadastro
-É **necessário **fornecer os seguintes dados seus: 
+É **necessário** fornecer os seguintes dados seus: 
 * Nome;
 * Email;
 * Senha;
