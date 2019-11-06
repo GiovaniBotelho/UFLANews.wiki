@@ -1,5 +1,5 @@
 # Login
-Esta é a tela de **Login**, são solicitados um email e senha necessários para o acesso ao aplicativo. Caso já possua um cadastrado, basta preencher os
+A tela inicial da aplicação, são solicitados um email e senha necessários para o acesso ao aplicativo. Caso já possua um cadastrado, basta preencher os
 campos **Email** e **Senha** e clicar em **Entrar** que foram cadastrados previamente. 
 
 Após clicar no botão **Entrar**, aguarde a autenticação de suas credenciais e então será exibido o feed principal.
