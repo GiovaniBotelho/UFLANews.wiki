@@ -1,5 +1,5 @@
 Nessa página são listados **todos** os publicadores do UFLANews. 
-É possível realizar uma **busca **por um publicador na **barra de busca** localizada na parte superior da página.
+É possível realizar uma **busca** por um publicador na **barra de busca** localizada na parte superior da página.
 
 Para cada publicador listado é exibido as informações:
 * O nome do publicador;
