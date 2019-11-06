@@ -6,8 +6,8 @@ Essa é a **principal tela do aplicativo**. Nela são listadas as publicações 
 * Comentar;
 
 Ainda no **feed principal** é possível:
-* Buscar por uma publicação;
-* Acessar as publicações favoritadas;
-* Acessar a página dos publicadores inscritos;
-* Acessar a página de todos os publicadores;
-* Acessar a página Minha Conta.
+* Buscar por uma publicação (barra de busca);
+* Acessar as publicações favoritadas (botão Favoritos);
+* Acessar a página dos publicadores inscritos (botão Favoritos);
+* Acessar a página de todos os publicadores (botão Publicadores);
+* Acessar a página Minha Conta (ícone ![ícone Minha Conta](https://i.imgur.com/AXXFRDa.png)).
