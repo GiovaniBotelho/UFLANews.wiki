@@ -1,0 +1,1 @@
+UFLANews - [Breno Tiso](https://github.com/brenotiso), [Giovani Botelho](https://github.com/GiovaniBotelho), [Maurício Vieira](https://github.com/mauriciovr13), [Pedro Moreira](https://github.com/pereke) e [Vinícius Spinelli](https://github.com/VSpinelliG).
