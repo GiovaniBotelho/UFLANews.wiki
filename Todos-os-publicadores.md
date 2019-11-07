@@ -7,4 +7,4 @@ Para cada publicador listado é exibido as informações:
 * Seu número de inscritos;
 * Sua quantidade de publicações;
 
-Clicando no _card_ de um dos publicadores listados você será levado para a página daquele publicador.
+Clicando no _card_ de um dos publicadores listados você será levado para a [página daquele publicador](https://github.com/GiovaniBotelho/UFLANews/wiki/Página-de-um-publicador).
