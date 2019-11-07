@@ -1,4 +1,4 @@
-Essa é a **principal tela do aplicativo**. Nela são listadas as publicações mais recentes do publicadores do UFLANews. Através desta tela é possível realizar as seguintes **ações** em referente a uma **publicação**:
+Essa é a **principal tela do aplicativo**. Nela são listadas as publicações mais recentes do publicadores do UFLANews. Através desta tela é possível realizar as seguintes [ações](https://github.com/GiovaniBotelho/UFLANews/wiki/Ações-em-uma-publicação) referentes a uma **publicação**:
 * Acessar;
 * Curtir;
 * Favoritar;
