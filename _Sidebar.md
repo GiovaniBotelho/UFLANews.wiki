@@ -1,8 +1,9 @@
-* Home
-* Ações em uma publicação
-* Feed principal
-* Gerenciar inscrição em um publicador
-* Minha Conta
-* Página de um publicador
-* Tela inicial
-* Todos os publicadores
+* [Introdução](https://github.com/GiovaniBotelho/UFLANews/wiki)
+* [Feed principal](https://github.com/GiovaniBotelho/UFLANews/wiki/Feed-principal)
+* [Buscar publicação](https://github.com/GiovaniBotelho/UFLANews/wiki/Feed-principal)
+* [Ações em uma publicação](https://github.com/GiovaniBotelho/UFLANews/wiki/Ações-em-uma-publicação)
+* [Buscar publicador](https://github.com/GiovaniBotelho/UFLANews/wiki/Todos-os-publicadores)
+* [Inscrever/Desinscrever em um publicador](https://github.com/GiovaniBotelho/UFLANews/wiki/Gerenciar-inscrição-em-um-publicador)
+* [Página de um publicador](https://github.com/GiovaniBotelho/UFLANews/wiki/Página-de-um-publicador)
+* [Alterar dados cadastrais](https://github.com/GiovaniBotelho/UFLANews/wiki/Minha-Conta)
+* [Sair do aplicativo](https://github.com/GiovaniBotelho/UFLANews/wiki/Minha-Conta)
