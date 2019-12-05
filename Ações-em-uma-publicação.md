@@ -11,7 +11,7 @@ Para **remover** o **gostei/curtida**, clique novamente no ícone ![curtida](htt
 Para realizar um comentário em uma **publicação**, clique no ícone ![comentar](https://i.imgur.com/9hhyShJ.png) da publicação desejada. No campo _Adicione um comentário_ **digite** seu comentário e então clique no botão **Publicar**.
 
 ## Excluindo um comentário
-Caso você deseje remover um comentário que **você** realizou em dada publicação, basta localizar seu comentário dentre os comentários da publicação em questão e clicar no ícone ![excluir](https://i.imgur.com/REoYP0I.png).
+Caso você deseje remover um comentário que **você** realizou em dada publicação, basta localizar seu comentário dentre os comentários da publicação em questão e clicar no ícone ![excluir](https://i.imgur.com/kfrsBmN.png).
 
 ## Respondendo a um comentário
 É possível que você responda a qualquer comentário de uma publicação, para isso clique no link **Responder** no comentário que você deseja responder. No campo _Adicione um comentário_ **digite** seu comentário e então clique no botão **Publicar**. É possível excluir uma resposta da mesma forma que se exclui um comentário.
