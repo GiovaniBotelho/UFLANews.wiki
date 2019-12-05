@@ -10,4 +10,4 @@ Ainda no **feed principal** é possível:
 * Acessar as publicações favoritadas (botão Favoritos);
 * Acessar a página dos publicadores inscritos (botão Favoritos);
 * Acessar a página de todos os publicadores (botão Publicadores);
-* Acessar a página Minha Conta (ícone ![ícone Minha Conta](https://i.imgur.com/AXXFRDa.png)).
+* Acessar a página Minha Conta (ícone ![ícone Minha Conta](https://i.imgur.com/O9KYh2E.png)).
